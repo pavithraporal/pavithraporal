@@ -1,5 +1,4 @@
 # Hi, I'm Pavitra Poral 👋
-
 > CSE student @ BITM Ballari · Full Stack Developer in the making
 
 I'm currently building my skills in the MERN stack — learning by doing through mini projects and hands-on practice. Always up for new challenges and hackathons.
@@ -21,6 +20,11 @@ I'm currently building my skills in the MERN stack — learning by doing through
 ---
 
 ## 🚀 Projects
+
+### 🎵 Spotify Clone
+A pixel-perfect, responsive clone of Spotify's web UI — built with HTML, CSS & JavaScript. Features a working music player, trending songs, popular artists, albums, radio, and featured charts sections.
+
+🔗 [Live Demo](https://pavitra-spotify.onrender.com/) &nbsp;|&nbsp; Deployed on Render
 
 ### 🎬 Netflix Clone
 A frontend clone of Netflix built with HTML, CSS & JavaScript. Focuses on responsive layout and UI design.
